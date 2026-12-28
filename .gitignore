@@ -1,0 +1,18 @@
+# Deployment repository: publish only reviewed web builds.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.zip
+*.exe
+*.dat
+.godot/
+.git-credentials
+credentials*
+secrets*
+project.godot
+*.gd
+*.tscn
+*.blend

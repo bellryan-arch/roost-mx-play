@@ -1,0 +1,9 @@
+Edited Freesound recordings (trim, mix, EQ and speed changes). CC0 richwise 361407, hisoul 442379, qubodup 60014, pcmac 464527, EchoCinematics 132901, bouncyballblue 534157. Bike Close Skip Skid 1 by Geoff-Bremner-Audio https://freesound.org/s/734184/ https://creativecommons.org/licenses/by-nc/4.0/ | fre 5.wav by melack https://freesound.org/s/9157/ https://creativecommons.org/licenses/by/4.0/
+
+ROOST MX 0.5.24 free noncommercial playtest.
+Credits above are preserved from the audition reel. Additional edits include
+band filtering, fades, crossfaded loops, pitch changes and dynamic levels.
+The original brake squeal and launch transient are omitted. Tire scrubbing
+uses the gravel recording, and wind uses filtered air from the jump sequence.
+Replace the noncommercial material or secure permission before commercial use.
+The drive recording was retimed and leveled for a steady RPM loop.
